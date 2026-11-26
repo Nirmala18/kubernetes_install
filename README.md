@@ -1,0 +1,2 @@
+# kubernetes_install
+kubernetes_dashboard_yaml
